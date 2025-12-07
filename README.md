@@ -7,6 +7,9 @@
 ## Overview
 A simple command-line habit tracker that stores habits and daily completion entries in an SQLite database and can generate simple completion charts with matplotlib.
 
+## Video Link
+https://youtu.be/xUser5DocOM
+
 ## Repository structure
 - code/ - source code (main.py, database.py, visualizer.py)
 - data/ - SQLite database (created at runtime)
