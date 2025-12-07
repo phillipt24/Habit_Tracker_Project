@@ -1,0 +1,4 @@
+1. Run `python code/main.py`
+2. Choose '1' to add a habit (e.g., "Exercise")
+3. Choose '3' to mark completion for today (select habit id)
+4. Choose '5' to generate a chart (PNG saved to docs/)
